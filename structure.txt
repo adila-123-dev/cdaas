@@ -1,0 +1,67 @@
+.
+|-- README.md
+|-- agent
+|   |-- Dockerfile
+|   |-- agent
+|   |   |-- config_applier.py
+|   |   |-- forwarder.py
+|   |   |-- heartbeat.py
+|   |   |-- main.py
+|   |   `-- registration.py
+|   `-- tests
+|-- controller
+|   |-- Dockerfile
+|   |-- app
+|   |   |-- __pycache__
+|   |   |   `-- main.cpython-311.pyc
+|   |   |-- api
+|   |   |   |-- __pycache__
+|   |   |   |   `-- nodes.cpython-311.pyc
+|   |   |   `-- nodes.py
+|   |   |-- core
+|   |   |   `-- config.py
+|   |   |-- db
+|   |   |   |-- __pycache__
+|   |   |   |   `-- database.cpython-311.pyc
+|   |   |   |-- base.py
+|   |   |   `-- database.py
+|   |   |-- main.py
+|   |   |-- models
+|   |   |   |-- __pycache__
+|   |   |   |   `-- node.cpython-311.pyc
+|   |   |   `-- node.py
+|   |   |-- services
+|   |   `-- ws
+|   |-- requirements.txt
+|   `-- tests
+|-- dashboard
+|   |-- package.json
+|   `-- src
+|-- deploy
+|   |-- docker-compose.infra.yml
+|   |-- docker-compose.simulation.yml
+|   |-- mosquitto
+|   |   `-- mosquitto.conf
+|   `-- overlay
+|-- docs
+|   |-- api.md
+|   |-- architecture.md
+|   |-- deployment.md
+|   |-- scoring.md
+|   |-- security.md
+|   |-- testing.md
+|   `-- user-guide.md
+|-- honeypots
+|   |-- api
+|   |-- db
+|   |-- ssh
+|   `-- web
+|-- scripts
+|   |-- attacks
+|   `-- fake_events.py
+|-- shared
+|   `-- event_schema.py
+|-- structure.txt
+`-- test_db.py
+
+31 directories, 34 files
